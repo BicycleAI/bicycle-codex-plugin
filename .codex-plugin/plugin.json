@@ -1,6 +1,6 @@
 {
   "name": "bicycle-ai",
-  "version": "0.4.8",
+  "version": "0.4.9",
   "license": "MIT",
   "description": "Explore your Bicycle data and answer business questions through Studio's query tools.",
   "homepage": "https://app.bicycle.ai",
@@ -15,7 +15,7 @@
     "shortDescription": "Explore Bicycle data",
     "longDescription": "Bicycle AI's OAuth connector and analyst skills for discovering accessible metrics, following each model's SQL language and explaining results.",
     "developerName": "Bicycle",
-    "category": "Productivity",
+    "category": "Data & Analytics",
     "capabilities": [],
     "defaultPrompt": "Use Bicycle to explore available metrics and answer my data question.",
     "logo": "./assets/icon.png",
@@ -80,7 +80,7 @@
         }
       },
       "publication": {
-        "release_notes": "Bicycle AI 0.4.8 preserves each review prompt in its scenario description so the OpenAI submission importer retains it. Analyst skills and the MCP endpoint are unchanged from 0.4.7."
+        "release_notes": "Bicycle AI 0.4.9 lists the plugin in Data & Analytics."
       }
     }
   }
