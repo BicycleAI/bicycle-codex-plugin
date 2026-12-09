@@ -8,7 +8,7 @@ description: Discover accessible Bicycle models, their SQL language, metric mean
 Use the bundled Bicycle AI MCP connection. Resolve its tools by their actual client
 names; the namespace prefix differs between clients. If disconnected, direct the
 user to add or connect Bicycle AI in the plugin's Connectors tab in Claude chat or
-Cowork, or use the client's MCP authentication flow in Claude Code or Codex. Do not
+Cowork, or use the current client's MCP authentication flow. Do not
 request credentials in chat, switch identities, or invent a fallback API.
 
 ## Choose the domain

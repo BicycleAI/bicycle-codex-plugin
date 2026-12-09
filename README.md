@@ -12,8 +12,8 @@ skills for answering business questions through Bicycle Studio's query tools.
 
 Use a Bicycle account with access to an onboarded domain and a client that supports
 plugins and remote MCP authentication. The installation instructions below are for
-Claude Code and Codex. While the GitHub repositories are private, installation
-requires access to the corresponding repository.
+Claude Code and Codex. For GitHub Copilot, see the
+[Bicycle Copilot plugin](https://github.com/BicycleAI/bicycle-copilot-plugin).
 
 ## Install
 

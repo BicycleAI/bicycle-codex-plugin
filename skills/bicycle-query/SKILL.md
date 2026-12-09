@@ -8,8 +8,7 @@ description: Answer business questions through Bicycle Studio's query tools usin
 Use the bundled Bicycle AI MCP connection and its `query_*` tools. Resolve the tools
 by their actual client names; the namespace prefix differs between clients. If
 disconnected, direct the user to add or connect Bicycle AI in the plugin's Connectors
-tab in Claude chat or Cowork, or use the client's MCP authentication flow in Claude
-Code or Codex. Never ask for credentials in chat or switch identities.
+tab in Claude chat or Cowork, or use the current client's MCP authentication flow. Never ask for credentials in chat or switch identities.
 
 | Tool | Use it to |
 |---|---|

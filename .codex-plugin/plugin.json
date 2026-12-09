@@ -1,6 +1,6 @@
 {
   "name": "bicycle-ai",
-  "version": "0.4.9",
+  "version": "0.4.11",
   "license": "MIT",
   "description": "Explore your Bicycle data and answer business questions through Studio's query tools.",
   "homepage": "https://app.bicycle.ai",
@@ -16,11 +16,17 @@
     "longDescription": "Bicycle AI's OAuth connector and analyst skills for discovering accessible metrics, following each model's SQL language and explaining results.",
     "developerName": "Bicycle",
     "category": "Data & Analytics",
-    "capabilities": [],
+    "capabilities": [
+      "Discover data models and metrics",
+      "Explore dimensions and filters",
+      "Run analytical SQL queries",
+      "Analyze trends, rankings and period comparisons"
+    ],
     "defaultPrompt": "Use Bicycle to explore available metrics and answer my data question.",
     "logo": "./assets/icon.png",
     "composerIcon": "./assets/icon.png",
     "privacyPolicyURL": "https://bicycle.ai/legal-privacy",
+    "termsOfServiceURL": "https://bicycle.ai/legal/terms",
     "websiteURL": "https://bicycle.ai",
     "supportURL": "https://docs.bicycle.ai/docs/claude/#get-help"
   },
@@ -80,7 +86,7 @@
         }
       },
       "publication": {
-        "release_notes": "Bicycle AI 0.4.9 lists the plugin in Data & Analytics."
+        "release_notes": "Adds capability labels for data discovery and analysis and links to Bicycle’s Terms of Service."
       }
     }
   }
